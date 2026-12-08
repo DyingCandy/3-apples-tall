@@ -53,6 +53,10 @@ func hit(damage_amount: float) -> void:
 	elif velocity.y < 0:
 		velocity.y = 100
 	hit_sound.play(0.5)
+	if velocity.x > 0:
+		velocity.x = 350
+	elif velocity.x < 0:
+		velocity.x = -350
 	print("hit recieved")
 	print(damage_amount)
 
